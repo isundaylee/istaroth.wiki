@@ -4,7 +4,7 @@
 
 This page showcases the key features of the Istaroth Web UI. The Web UI provides the most user-friendly way to interact with Istaroth, though it has limited thinking and reasoning capabilities. For more complex questions and research, we recommend using the Istaroth MCP server with a local LLM agent (such as Claude Code). See the main project `README.md` for details on this approach.
 
-## Asking Questions
+# Asking Questions
 
 You can ask questions related to Genshin lore through the Web UI:
 
@@ -12,7 +12,7 @@ You can ask questions related to Genshin lore through the Web UI:
  <img width="600" height="361" alt="Istaroth Web UI showing a Genshin lore question and response" src="https://github.com/user-attachments/assets/11d36e52-1d7e-4ccc-8278-c5bac0c6a8dd" />
 </div>
 
-## Citations and Sources
+# Citations and Sources
 
 The Web UI provides access to source and citation information for relevant parts of the model's response by hovering over highlighted text:
 
