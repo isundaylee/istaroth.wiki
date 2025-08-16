@@ -1,4 +1,4 @@
-Welcome to Project Istaroth!
+# Welcome to Project Istaroth!
 
 <img width="320" height="320" alt="logo-transparent" src="https://github.com/user-attachments/assets/a36d15fd-25d8-42d9-a9a0-0f2d2d260aaf" />
 
