@@ -12,6 +12,8 @@ You can ask questions related to Genshin lore through the Web UI:
  <img width="600" height="361" alt="Istaroth Web UI showing a Genshin lore question and response" src="https://github.com/user-attachments/assets/11d36e52-1d7e-4ccc-8278-c5bac0c6a8dd" />
 </div>
 
+Use the dropdown to select from a range of LLM models, from fast but limited to slower, higher-quality options. Choose the model that best fits your needs—speed for quick answers or quality for more detailed, accurate responses.
+
 # Citations and Sources
 
 The Web UI provides access to source and citation information for relevant parts of the model's response by hovering over highlighted text:
