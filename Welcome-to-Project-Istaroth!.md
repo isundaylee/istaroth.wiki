@@ -1,5 +1,3 @@
-# Welcome to Project Istaroth!
-
 <div align="center">
  <img width="320" height="320" alt="Istaroth project logo" src="https://github.com/user-attachments/assets/a36d15fd-25d8-42d9-a9a0-0f2d2d260aaf" />
 </div>
