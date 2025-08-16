@@ -1,6 +1,7 @@
 Welcome to Project Istaroth!
 
-<img width="320" height="320" alt="51AA9196-1749-46E4-B5C3-0D741E58ACE9" src="https://github.com/user-attachments/assets/fc503ef0-49a9-4233-8153-47476ea21e89" />
+<img width="320" height="320" alt="logo-transparent" src="https://github.com/user-attachments/assets/53758824-c607-43b9-b9f1-19a940ec1110" />
+
 
 Here we show-case various features of the Istaroth Web UI. This is the most user-friendly way of interacting with Istaroth, but does come with more limited thinking/reasoning capabilities. For more complex questions/research, using the Istaroth MCP server along with a local LLM agent (e.g. Claude Code) is recommended (see the main project `README.md` for this approach).
 
