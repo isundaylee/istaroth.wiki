@@ -10,16 +10,22 @@ This page showcases the key features of the Istaroth Web UI. The Web UI provides
 
 You can ask questions related to Genshin lore through the Web UI:
 
-<img width="815" height="491" alt="Istaroth Web UI showing a Genshin lore question and response" src="https://github.com/user-attachments/assets/11d36e52-1d7e-4ccc-8278-c5bac0c6a8dd" />
+<div align="center">
+ <img width="600" height="361" alt="Istaroth Web UI showing a Genshin lore question and response" src="https://github.com/user-attachments/assets/11d36e52-1d7e-4ccc-8278-c5bac0c6a8dd" />
+</div>
 
 ## Citations and Sources
 
 The Web UI provides access to source and citation information for relevant parts of the model's response by hovering over highlighted text:
 
-<img width="875" height="501" alt="Screenshot showing citation information appearing on hover over highlighted response text" src="https://github.com/user-attachments/assets/c4ec0c85-7652-49a7-a907-66445e6bca84" />
+<div align="center">
+ <img width="600" height="343" alt="Screenshot showing citation information appearing on hover over highlighted response text" src="https://github.com/user-attachments/assets/c4ec0c85-7652-49a7-a907-66445e6bca84" />
+</div>
 
 Click on any citation marker to open a full-featured citation panel, which includes the ability to load additional surrounding context:
 
-<img width="825" height="611" alt="Full-featured citation panel displaying source text with options to load more context" src="https://github.com/user-attachments/assets/f5e367d3-1cef-4a0a-8191-477d18af75bf" />
+<div align="center">
+ <img width="600" height="445" alt="Full-featured citation panel displaying source text with options to load more context" src="https://github.com/user-attachments/assets/f5e367d3-1cef-4a0a-8191-477d18af75bf" />
+</div>
 
 You can also use the button in the top-right corner to enter full-screen mode for better readability of the source text.
