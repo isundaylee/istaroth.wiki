@@ -27,3 +27,7 @@ Click on any citation marker to open a full-featured citation panel, which inclu
 </div>
 
 You can also use the button in the top-right corner to enter full-screen mode for better readability of the source text.
+
+# Sharing
+
+Use the two buttons on the answer sheet to share your answer as either a URL link or an exported image.
