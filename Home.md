@@ -14,3 +14,8 @@ The Web UI also provides the ability to access source/citation information for r
 
 <img width="875" height="501" alt="Screenshot 2025-08-15 at 11 34 45 PM" src="https://github.com/user-attachments/assets/c4ec0c85-7652-49a7-a907-66445e6bca84" />
 
+You can click on the citation marker to access a more full-featured citation panel, including the ability to load more surrounding chunks:
+
+<img width="825" height="611" alt="Screenshot 2025-08-15 at 11 59 11 PM" src="https://github.com/user-attachments/assets/f5e367d3-1cef-4a0a-8191-477d18af75bf" />
+
+You can also use the button on the top-right corner to enter full-screen mode to better see the source text.
